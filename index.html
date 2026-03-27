@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Access Required</title>
+</head>
+<body style="background:black; color:white; text-align:center; font-family:sans-serif;">
+
+  <h1>גישה למידע חסוי</h1>
+  <p>הכנס קוד גישה</p>
+
+  <input type="password" id="pass" placeholder="קוד">
+  <button onclick="checkPass()">כניסה</button>
+
+  <p id="error" style="color:red;"></p>
+
+  <script>
+    function checkPass() {
+      var pass = document.getElementById("pass").value;
+
+      if(pass === "CROWN") {
+        window.location.href = "PASTE_BARON_LINK";
+      }
+      else if(pass === "WHISPER") {
+        window.location.href = "PASTE_MAID_LINK";
+      }
+      else {
+        document.getElementById("error").innerText = "קוד שגוי";
+      }
+    }
+  </script>
+
+</body>
+</html>
